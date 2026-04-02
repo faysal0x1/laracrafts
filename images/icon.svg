@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="LaraCraft icon">
+  <rect width="128" height="128" rx="20" fill="#0B1220"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 40c0-6 5-11 11-11h8" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M36 88c0 6 5 11 11 11h8" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M92 40c0-6-5-11-11-11h-8" stroke="#FF6B2C" stroke-width="8"/>
+    <path d="M92 88c0 6-5 11-11 11h-8" stroke="#FF6B2C" stroke-width="8"/>
+    <path d="M58 42l24 24" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M66 34l28 28" stroke="#FF6B2C" stroke-width="8"/>
+    <path d="M44 88l18-18" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M36 96l18-18" stroke="#FF6B2C" stroke-width="8"/>
+  </g>
+</svg>

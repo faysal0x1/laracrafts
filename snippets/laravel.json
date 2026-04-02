@@ -1,0 +1,18 @@
+{
+  "Laravel File Doc": {
+    "prefix": "lardoc",
+    "body": [
+      "# $1Controller",
+      "",
+      "## Description",
+      "$2",
+      "",
+      "## Methods",
+      "- $3",
+      "",
+      "## Notes",
+      "$0"
+    ],
+    "description": "Generate a Markdown doc template for Laravel files with cursor ready"
+  }
+}

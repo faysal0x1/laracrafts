@@ -1,0 +1,75 @@
+{
+  "name": "laracraft",
+  "displayName": "LaraCraft",
+  "description": "Simplify Laravel development: generate files, run Artisan commands, and navigate effortlessly.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "laracraft.addController", "title": "LaraCraft: Add Laravel Controller" },
+      { "command": "laracraft.addResourceController", "title": "LaraCraft: Add Resource Controller (CRUD)" },
+      { "command": "laracraft.addModel", "title": "LaraCraft: Add Laravel Model" },
+      { "command": "laracraft.addMigration", "title": "LaraCraft: Add Migration" },
+      { "command": "laracraft.addSeeder", "title": "LaraCraft: Add Seeder" },
+      { "command": "laracraft.addFactory", "title": "LaraCraft: Add Factory" }
+    ],
+    "menus": {
+      "explorer/context": [
+        { "command": "laracraft.addController", "when": "explorerResourceIsFolder", "group": "navigation" },
+        { "command": "laracraft.addResourceController", "when": "explorerResourceIsFolder", "group": "navigation" },
+        { "command": "laracraft.addModel", "when": "explorerResourceIsFolder", "group": "navigation" }
+      ],
+      "commandPalette": [
+        { "command": "laracraft.addController", "group": "navigation" },
+        { "command": "laracraft.addResourceController", "group": "navigation" },
+        { "command": "laracraft.addModel", "group": "navigation" },
+        { "command": "laracraft.addMigration", "group": "navigation" },
+        { "command": "laracraft.addSeeder", "group": "navigation" },
+        { "command": "laracraft.addFactory", "group": "navigation" }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "laracraft",
+          "title": "LaraCraft",
+          "icon": "images/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "laracraft": [
+        {
+          "id": "laracraft.actions",
+          "name": "LaraCraft Studio",
+          "type": "webview"
+        }
+      ]
+    },
+    "snippets": [
+      {
+        "language": "markdown",
+        "path": "./snippets/laravel.json"
+      }
+    ]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.110.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
